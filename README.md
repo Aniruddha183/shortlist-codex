@@ -6,6 +6,16 @@ A personal job search dashboard built with Codex. Keep applications, follow-ups,
 
 ![Job pipeline with an upcoming technical interview](docs/desktop.png)
 
+## Version 3
+
+- In **Add application**, paste a public Greenhouse or Lever job URL and click **Import URL**. The browser requests that posting from the board. Check the result before saving, especially company names derived from account slugs. Other sites require manual entry.
+- In **Résumé studio**, choose **Import PDF** and review the text before replacing your base résumé. PDF.js extracts selectable text on your device. Locked or scanned files need a text alternative. The limits are 25 pages and 10 MB.
+- In **Interview prep**, start practice and select **Read aloud** or **Dictate**. The browser may use an external speech service. Allow microphone access only when you want to speak. Shortlist stores the transcript with the role, not the audio.
+- **Get AI feedback** reviews the current answer. **Coach me on this device** offers résumé suggestions or interview questions. Both use WebLLM and Qwen2.5 1.5B on WebGPU. The initial download is around 1 GB and may take several minutes. Use a recent desktop Chrome browser with GPU acceleration. Inference uses the first 1,700 characters of the posting, 1,900 of the résumé and 1,200 of the current answer. Check generated advice yourself. No hosted API key is required.
+- **Analytics** counts the milestones each role reached and shows recurring missing terms. Earlier steps are inferred from later stages. Older closed jobs without milestone data cannot be reconstructed.
+
+PDF.js and WebLLM load on demand from jsDelivr with version and integrity checks. Model files are downloaded separately. These features need network access for setup. Use the HTTPS deployment for the full experience. The optional Python server is a separate OpenAI coaching path.
+
 ## From the daily plan to a practice answer
 
 Daily Focus ranks outstanding actions by date, using the application stage to break ties. Open **View plan** to see the rest. In Applications, switch to **Board** and drag a role between stages or use its stage menu on mobile.
@@ -53,17 +63,18 @@ Open http://127.0.0.1:8765 and use the coach in Résumé studio or Interview pre
 
 ## How Codex helped
 
-Codex built the dashboard and local server, wrote browser tests, and exercised the application in isolated Chrome profiles. Testing covered reload persistence, stage changes, filtering, backup recovery, preparation notes, guided demo isolation and exports. The public site runs the static interface only. The optional local server keeps the API credential outside the HTML.
+Codex built the dashboard and local server, wrote browser tests, and exercised the application in isolated Chrome profiles. Testing covered reload persistence, stage changes, filtering, backup recovery, preparation notes, guided demo isolation and exports. The public site performs model inference in the browser. The optional local server keeps the API credential outside the HTML.
 
 ## Verification
 
-For the browser checks install Node.js and Google Chrome, then run these commands from the project folder. The tests run with synthetic records in fresh profiles.
+For the browser checks install Node.js and Google Chrome, then run these commands from the project folder. The feature suite downloads PDF.js, simulates speech recognition and uses a fixture for job import. The tests run with synthetic records in fresh profiles.
 
 ```sh
 npm install --no-save --package-lock=false playwright@1.58.2
 node tests/test.cjs
 node tests/tour.cjs
 node tests/advanced.cjs
+node tests/features.cjs
 ```
 
 
