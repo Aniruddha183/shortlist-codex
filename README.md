@@ -2,9 +2,19 @@
 
 A personal job search dashboard built with Codex. Keep applications, follow-ups, résumé evidence and interview notes together. The app has no build step.
 
-[Open Shortlist](https://aniruddha183.github.io/shortlist-codex/) · [Try the four-step guided demo](https://aniruddha183.github.io/shortlist-codex/?tour=1)
+[Open Shortlist](https://shortlist-codex-183.vercel.app/) · [Try the four-step guided demo](https://shortlist-codex-183.vercel.app/?tour=1)
 
 ![Job pipeline with an upcoming technical interview](docs/desktop.png)
+
+## From the daily plan to a practice answer
+
+Daily Focus ranks outstanding actions by date, using the application stage to break ties. Open **View plan** to see the rest. In Applications, switch to **Board** and drag a role between stages or use its stage menu on mobile.
+
+![Application stages](docs/board.png)
+
+Select **Start practice** to rehearse answers with a 90-second timer. Pause as needed, check your answer for context, action and results, and revisit it later. The checklist is a self-assessment.
+
+![Practice session](docs/practice.png)
 
 ## One role, from posting to interview
 
@@ -53,6 +63,7 @@ For the browser checks install Node.js and Google Chrome, then run these command
 npm install --no-save --package-lock=false playwright@1.58.2
 node tests/test.cjs
 node tests/tour.cjs
+node tests/advanced.cjs
 ```
 
 

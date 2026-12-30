@@ -828,6 +828,526 @@
         margin: 0;
       }
     }
+    body {
+      background: #f6f8f7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .intro {
+      margin: 23px 0 20px;
+    }
+    header {
+      height: 63px;
+    }
+    .card {
+      box-shadow: 0 4px 18px #17363004;
+      border-color: #e1e7e4;
+    }
+    button {
+      transition:
+        background 0.18s,
+        transform 0.18s,
+        box-shadow 0.18s;
+    }
+    button:active {
+      transform: scale(0.98);
+    }
+    .focus {
+      position: relative;
+      isolation: isolate;
+      background: #073e3d;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px #184b4010;
+    }
+    .vista {
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 67%;
+      height: 100%;
+      z-index: -2;
+    }
+    .focus:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(90deg, #073e3d 0%, #073e3d 34%, transparent 64%);
+    }
+    .focusText {
+      padding: 26px 32px;
+      color: white;
+      max-width: 58%;
+      overflow-wrap: anywhere;
+    }
+    .kicker {
+      letter-spacing: 1.65px;
+      font-size: 10px;
+      font-weight: 700;
+      color: #ade8cf;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .focus h2 {
+      font-size: clamp(25px, 2.35vw, 38px);
+      font-weight: 600;
+      letter-spacing: -1px;
+      margin: 10px 0 2px;
+    }
+    .note {
+      font-size: 14px;
+      color: #d4eae4;
+    }
+    .focus .row {
+      margin-top: 19px;
+    }
+    .cream,
+    .ghost {
+      font-size: 13px;
+      padding: 10px 15px;
+    }
+    .cream {
+      background: #e2fac5;
+      color: #114031;
+    }
+    .cream:hover {
+      background: #f3ffe5;
+      box-shadow: 0 3px 12px #16292830;
+    }
+    .ghost {
+      color: white;
+      border: 1px solid #ffffff50;
+    }
+    .ghost:hover {
+      background: #ffffff20;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 19px 0 23px;
+    }
+    .metrics button {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      justify-content: start;
+      gap: 14px;
+      text-align: left;
+      position: relative;
+      overflow: hidden;
+      padding: 17px 19px;
+    }
+    .metrics button:hover,
+    .board article:hover {
+      box-shadow: 0 6px 16px #1d423d10;
+      transform: translateY(-2px);
+    }
+    .metrics .symbol {
+      display: grid;
+      place-items: center;
+      background: color-mix(in srgb, var(--tone) 12%, white);
+      color: var(--tone);
+      width: 41px;
+      height: 41px;
+      border-radius: 12px;
+    }
+    .metrics b {
+      font-size: 25px;
+      letter-spacing: -0.7px;
+      font-weight: 650;
+      line-height: 1.2;
+    }
+    .metrics small {
+      font-weight: 500;
+      margin-bottom: 3px;
+    }
+    .metrics i {
+      height: 4px;
+      width: 24%;
+      border-radius: 5px;
+      position: absolute;
+      bottom: 23px;
+      right: 19px;
+      background: linear-gradient(90deg, var(--tone) var(--pct), #edf1ef var(--pct));
+    }
+    .metrics svg {
+      width: 21px;
+      height: 21px;
+    }
+    .board {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(188px, 1fr);
+      overflow: auto;
+      gap: 12px;
+      padding-bottom: 18px;
+    }
+    .board section {
+      background: #ebf0ee;
+      border-radius: 14px;
+      padding: 11px;
+      min-height: 360px;
+      border-top: 3px solid var(--tone);
+    }
+    .board section.over {
+      background: #d1e8dc;
+    }
+    .board section > div {
+      padding: 6px 4px;
+    }
+    .board article {
+      background: white;
+      border-radius: 12px;
+      padding: 13px;
+      margin-top: 12px;
+      border: 1px solid #e0e8e5;
+      transition: 0.2s;
+    }
+    .board article button {
+      flex-direction: column;
+      align-items: start;
+      text-align: left;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      width: 100%;
+      padding: 0 0 12px;
+      gap: 5px;
+      font-size: 13px;
+      font-weight: 400;
+    }
+    .board article b {
+      font-size: 15px;
+      margin-top: 6px;
+    }
+    .board article button:hover {
+      background: white;
+    }
+    .board article select {
+      padding: 6px;
+      font-size: 12px;
+    }
+    .board article svg {
+      width: 14px;
+    }
+    .board .logo svg {
+      width: 24px;
+    }
+    .board p {
+      font-size: 12px;
+      padding: 18px 0;
+      text-align: center;
+    }
+    .switch {
+      display: flex;
+      background: #e8eeeb;
+      border-radius: 10px;
+      padding: 4px;
+      gap: 3px;
+    }
+    .switch button {
+      font-size: 13px;
+    }
+    .switch .on {
+      background: white;
+      box-shadow: 0 1px 4px #183f3420;
+    }
+    .practice {
+      background: #0d4642;
+      color: white;
+      border-radius: 15px;
+      padding: 20px;
+      margin: 15px 0;
+    }
+    .practice .between {
+      color: #bde2d7;
+    }
+    .practice b {
+      font: 600 23px monospace;
+      color: #d5f7bb;
+    }
+    .practice h2 {
+      margin: 17px 0;
+      font-size: 21px;
+      line-height: 1.35;
+    }
+    .meter {
+      height: 4px;
+      background: #ffffff29;
+      margin: 18px 0;
+    }
+    .meter i {
+      display: block;
+      height: 100%;
+      background: #d5f7bb;
+      transition: width 0.3s;
+    }
+    .checks {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+    .checks label {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      padding: 8px;
+      border: 1px solid #dae3df;
+      border-radius: 8px;
+      margin: 0;
+    }
+    .checks input {
+      width: auto;
+      accent-color: #0b7062;
+      margin: 0;
+    }
+    .checks label:has(:checked) {
+      background: #e6f5ef;
+      color: #136653;
+    }
+    .practiceTop {
+      margin: 12px 0;
+      background: #e8f3ee;
+      padding: 12px;
+      border-radius: 12px;
+      flex-wrap: wrap;
+    }
+    .practiceTop b {
+      font-size: 13px;
+    }
+    .practiceTop button {
+      font-size: 13px;
+    }
+    .intro p {
+      font-size: 14px;
+    }
+    .tourlink:before {
+      content: "▷";
+      font-size: 16px;
+    }
+    .demo {
+      background: #fff3dc;
+    }
+    .tools select {
+      min-width: 132px;
+    }
+    @media (max-width: 1180px) {
+      .metrics i {
+        display: none;
+      }
+      .metrics button {
+        padding: 14px;
+      }
+      .focusText {
+        padding: 23px;
+      }
+      .vista {
+        width: 73%;
+      }
+      .focus:before {
+        background: linear-gradient(90deg, #073e3d 28%, transparent 66%);
+      }
+    }
+    @media (max-width: 850px) {
+      .metrics {
+        gap: 9px;
+      }
+      .metrics button {
+        gap: 8px;
+        padding: 12px;
+      }
+      .metrics .symbol {
+        width: 32px;
+        height: 32px;
+      }
+      .focusText {
+        max-width: 62%;
+      }
+      .vista {
+        width: 80%;
+      }
+      .focus:before {
+        background: linear-gradient(90deg, #073e3d 24%, transparent 83%);
+      }
+    }
+    @media (max-width: 675px) {
+      .metrics {
+        grid-template-columns: 1fr 1fr;
+        margin: 12px 0 18px;
+      }
+      .metrics b {
+        font-size: 21px;
+      }
+      .metrics button {
+        gap: 12px;
+      }
+      .metrics small {
+        font-size: 11px;
+      }
+      .focusText {
+        max-width: none;
+        padding: 19px 18px 24px;
+      }
+      .focusText h2 {
+        font-size: 23px;
+        max-width: 85%;
+      }
+      .note {
+        font-size: 12px;
+        max-width: 72%;
+      }
+      .focus {
+        min-height: 228px;
+      }
+      .vista {
+        width: 100%;
+        height: auto;
+        top: auto;
+        bottom: 0;
+      }
+      .focus:before {
+        background:
+          linear-gradient(180deg, #073e3d 0%, #073e3d 37%, transparent 88%),
+          linear-gradient(90deg, #073e3d 2%, transparent 82%);
+      }
+      .focus .row {
+        gap: 6px;
+        margin-top: 14px;
+      }
+      .cream,
+      .ghost {
+        font-size: 12px;
+        padding: 8px 9px;
+      }
+      .intro {
+        position: relative;
+      }
+      .intro .primary {
+        font-size: 12px;
+        margin: 0;
+      }
+      .intro p {
+        font-size: 13px;
+      }
+      .board {
+        grid-auto-columns: 78%;
+      }
+      .tools input {
+        flex-basis: 100%;
+      }
+      .task .link {
+        white-space: normal;
+        max-width: 85px;
+      }
+      .kicker {
+        font-size: 9px;
+      }
+      .practice h2 {
+        font-size: 18px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition: none !important;
+      }
+    }
+    .score {
+      gap: 18px;
+      border-bottom: 1px solid #e6ece9;
+      padding-bottom: 20px;
+    }
+    .donut {
+      background: conic-gradient(#148973 var(--part), #e3eee8 var(--part));
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      width: 76px;
+      height: 76px;
+      flex-shrink: 0;
+    }
+    .donut b {
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: white;
+      width: 62px;
+      height: 62px;
+      font-size: 20px;
+      letter-spacing: -0.7px;
+    }
+    .question summary {
+      line-height: 1.55;
+    }
+    .question[open] summary {
+      color: var(--green);
+    }
+    .question[open] {
+      background: #f5faf8;
+      border-radius: 12px;
+      padding: 15px;
+    }
+    .question summary::marker {
+      color: #317e68;
+    }
+    .score small {
+      margin-top: 2px;
+    }
+    .card:has(> #advice) {
+      background: #eef6f2;
+    }
+    .board article .logo {
+      margin-bottom: 4px;
+    }
+    @media (max-width: 675px) {
+      .vista {
+        mask-image: linear-gradient(transparent, #000 41%);
+        width: 100%;
+        height: 54%;
+        bottom: 0;
+      }
+      .focusText {
+        padding-bottom: 75px;
+      }
+      .note {
+        max-width: 100%;
+        font-size: 12px;
+      }
+      .focusText h2 {
+        max-width: 100%;
+      }
+      .focus:before {
+        background: linear-gradient(90deg, #073e3d 1%, transparent 94%);
+      }
+      .intro {
+        gap: 10px;
+      }
+      .board {
+        scroll-snap-type: x proximity;
+      }
+      .board section {
+        scroll-snap-align: start;
+      }
+      .checks label {
+        font-size: 12px;
+        padding: 6px;
+      }
+      .checks {
+        gap: 6px;
+      }
+      .task .link {
+        font-size: 11px;
+      }
+      #toast {
+        bottom: 10px;
+        width: max-content;
+        max-width: 94vw;
+      }
+      .intro .primary {
+        padding: 10px 14px;
+      }
+    }
   </style>
   <body>
     <div id="shade" onclick="menu()"></div>
@@ -1135,7 +1655,238 @@
           "</div>"
         );
       }
-      const land = `<svg class="land" preserveAspectRatio="none" viewBox="0 0 400 140" aria-hidden="true"><defs><linearGradient id="fade"><stop stop-color="#103f3c"/><stop offset=".55" stop-color="#103f3c" stop-opacity="0"/></linearGradient><linearGradient id="sky" x2="0.9" y2="1"><stop stop-color="#103f3c"/><stop offset="1" stop-color="#448779"/></linearGradient><g id="pine"><path d="M0 0l-4 12h2l-5 9h4l-6 10H9L3 21h4l-5-9h2Z"/></g></defs><path fill="url(#sky)" d="M0 0H400V140H0Z"/><circle cx="278" cy="59" r="32" fill="#ffe2a5"/><path fill="#80af98" d="M0 118L100 78L134 82L188 49L230 74L249 68L284 80L336 45L360 53L400 27V140H0Z"/><path fill="#538f80" d="M0 140L114 90L149 101L209 70L240 85L282 90L320 65L347 76L400 49V140Z"/><path fill="#306f64" d="M0 136L158 112L200 92L227 99L249 96L298 110L400 60V140H0Z"/><path d="M0 140Q103 123 154 109T275 125L400 88V140" fill="#19554d"/><g fill="#0c3836">${Array.from({ length: 36 }, (_, i) => `<use href="#pine" transform="translate(${198 + i * 6} ${139 - i * 1.85 - 12 * Math.sin(i * 8) ** 2}) scale(${0.32 + i * 0.037})"/>`).join("")}<path d="M200 140L400 88V140Z"/></g><g fill="none" stroke="#b7e0ca" stroke-width="1.5" stroke-linecap="round"><path d="M198 26q6 0 8 5q2-5 8-6M221 38q4 0 6 4q2-4 6-4M178 39q4 0 6 4q2-4 6-4"/></g><path fill="url(#fade)" d="M0 0H400V140H0Z"/></svg>`;
+      const vista = `<svg class="vista" viewBox="0 0 800 280" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#3e918d"/><stop offset=".52" stop-color="#f9d7a0"/><stop offset="1" stop-color="#ffa470"/></linearGradient>
+<linearGradient id="veil"><stop stop-color="#073e3d"/><stop offset=".38" stop-color="#073e3d" stop-opacity=".57"/><stop offset=".72" stop-color="#073e3d" stop-opacity="0"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#fbd597"/><stop offset="1" stop-color="#488b80"/></linearGradient>
+<g id="tree"><path d="M0 -44L-5 -28L-2 -29L-9 -16L-4 -17L-12 -3L-1 -5L-1 0H1V-5L12 -3L5 -17L9 -16L3 -29L6 -28Z"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H800V280H0Z"/>
+<circle cx="562" cy="109" r="64" fill="#ffe9af" opacity=".19"/><circle cx="562" cy="109" r="48" fill="#fff2c4"/>
+<path d="M289 69h145l-37-4-28-1-11-4-31 4Z M583 87h130l-29-5h-24l-15-3-19 4Z M485 104h60l-13-3h-25Z" fill="#fff5d3" opacity=".58"/>
+<path d="M0 159L349 106L391 122L438 88L456 96L477 83L520 118L533 115L581 145L647 98L666 100L735 61L800 93V185H0Z" fill="#829c8b"/>
+<path d="M477 83L486 103L465 96L453 113L458 100L420 123L438 88L456 96Z M735 61L715 80L730 79L712 97L761 75Z" fill="#f9d4a3"/>
+<path d="M0 140L310 69L348 91L364 84L442 139L490 119L546 157L625 128L645 129L721 93L800 115V200H0Z" fill="#4e8580"/>
+<path d="M0 175L346 124L403 138L472 169L520 174L624 157L716 124L800 140V218H0Z" fill="#2a6967"/>
+<path d="M316 178H738L800 280H200Z" fill="url(#lake)"/>
+<path d="M547 184h55m-77 5h45m-22 7h63m-81 9h48m-90 7h37m30 2h31m-41 11h56" stroke="#ffdfa4" opacity=".8" stroke-width="2"/>
+<path d="M0 163L319 116L454 183L507 192L353 201L503 237L800 268V280H0Z" fill="#175451"/>
+<path d="M800 99L758 132L710 149L634 183L601 192L727 201L800 185Z" fill="#16504f"/>
+<g fill="#164e4d">${Array.from({ length: 43 }, (_, i) => `<use href="#tree" transform="translate(${620 + i * 4.4} ${189 - i * 1.38}) scale(${0.3 + i * 0.008 + 0.19 * Math.sin(i * 4)})"/>`).join("")}</g>
+<path fill="#0a3939" d="M800 164Q748 177 674 202T574 237L480 247L358 220L0 175V280H800Z"/>
+<g fill="#092f30">${Array.from({ length: 50 }, (_, i) => `<use href="#tree" transform="translate(${790 - i * 11} ${i < 19 ? 177 + i * 4 : 260 - (i - 19) * 1.96}) scale(${i < 7 ? 2.8 - i * 0.31 : i < 21 ? 0.48 + 0.32 * Math.cos(i * 5) : 0.51 + (i - 19) * 0.04 + 0.38 * Math.cos(i * 5)})"/>`).join("")}</g>
+<g transform="translate(682 186)"><path fill="#102f31" d="M-11 28L-5 -34H0L-7 28ZM12 26L5 -34H1L8 26ZM-21 -32H21V-28H-21Z"/><path d="M-7 -22L8 -4L-9 13L10 25M7 -22L-8 -4L10 13" stroke="#092e32" stroke-width="2.6" fill="none"/><path fill="#a85634" d="M-14 -51H14V-32H-14Z"/><path fill="#ffdc81" d="M-12 -48H-6V-38H-12ZM-4 -48H3V-38H-4ZM5 -48H12V-38H5Z"/><path fill="#0a3437" d="M-21 -50L-6 -62H8L22 -50Z M-19 -40H-17V-32H-19ZM18 -40H20V-32H18Z"/><path stroke="#0a3437" d="M-20 -40H20M0 -61V-85" stroke-width="2"/><path fill="#ff9d52" d="M1 -84L19 -80L1 -76Z"/></g>
+<g fill="none" stroke="#1b5351" stroke-width="2" stroke-linecap="round"><path d="M462 48q7 0 9 5q3-6 10-6M493 35q5 0 7 4q3-5 8-4M503 60q4 0 6 3q2-4 6-4"/></g><path fill="url(#veil)" d="M0 0H800V280H0Z"/></svg>`;
+      let boardMode = false;
+      function priorities() {
+        return jobs()
+          .filter((j) => j.stage !== 4 && !j.done)
+          .map((j) => {
+            const delta = j.due ? Math.round((Date.parse(j.due) - Date.parse(day())) / 86400000) : null;
+            const [ok, gap] = match(j.jd, data().resume);
+            const matchPct =
+              ok.length + gap.length ? Math.round((100 * ok.length) / (ok.length + gap.length)) : null;
+            const time =
+              delta === null
+                ? "No date"
+                : delta < 0
+                  ? "Overdue"
+                  : delta === 0
+                    ? "Today"
+                    : delta === 1
+                      ? "Tomorrow"
+                      : fmt(j.due);
+            const action = ["Review résumé", "Draft follow-up", "Start practice", "Review offer"][
+              j.stage
+            ];
+            return {
+              j,
+              delta,
+              time,
+              action,
+              matchPct,
+              rank: delta === null ? 999999 : delta * 10 - [1, 2, 3, 4][j.stage],
+            };
+          })
+          .sort((a, b) => a.rank - b.rank);
+      }
+      function takeAction(id) {
+        let j = job(id);
+        if (j.stage === 2) {
+          go(4, "", id);
+          if (j.jd.trim()) practice(0);
+        } else if (j.stage === 1) draft(id);
+        else if (j.stage === 0) go(3, "", id);
+        else detail(id);
+      }
+      function plan() {
+        show(
+          "Your action plan",
+          `<p>Open tasks by due date. For the same date, offers and interviews come first. Undated roles come last.</p>` +
+            priorities()
+              .map(
+                ({ j, time, action, matchPct }) =>
+                  `<div class="task">${logo(j)}<div class="grow wrap"><strong>${esc(j.company)} · ${time}</strong><small>${esc(j.task || j.role)}${matchPct === null ? "" : " · " + matchPct + "% keyword match"}</small></div><button class="link" onclick="takeAction('${j.id}')">${action} →</button></div>`,
+              )
+              .join(""),
+        );
+      }
+      function focusPanel() {
+        let top = priorities()[0],
+          j = top?.j;
+        return `<section class="focus">${vista}<div class="focusText"><div class="kicker">${I("Target")} DAILY FOCUS　·　${top ? top.time.toUpperCase() : "ALL CLEAR"}</div><h2>${j ? esc(["Apply to ", "Follow up with ", "Prepare for ", "Review offer from "][j.stage] + j.company) : "Find your next opportunity"}</h2><div class="note">${j ? esc(j.role) + (j.task ? "　·　" + esc(j.task) : "") : "Save a posting to start planning your next move."}</div><div class="row">${j ? `<button class="cream" onclick="takeAction('${j.id}')">${top.action} ${I("ArrowRight")}</button><button class="ghost" onclick="plan()">View plan</button>` : '<button class="cream" onclick="edit()">Save a role</button>'}</div></div></section>`;
+      }
+      const palette = ["#8193aa", "#4187db", "#9564cf", "#129972", "#cd7762"];
+      function metrics() {
+        return (
+          '<div class="metrics">' +
+          [
+            ["Total roles", "BriefcaseBusiness", ""],
+            ["Applied", "Send", 1],
+            ["Interviews", "MessagesSquare", 2],
+            ["Offers", "Trophy", 3],
+          ]
+            .map(([t, i, s]) => {
+              let count = jobs().filter((j) => s === "" || j.stage === s).length;
+              return `<button onclick="go(1,'${s}')" style="--tone:${palette[s || 0]}"><span class="symbol">${I(i)}</span><span><small>${t}</small><b>${count}</b></span><i style="--pct:${(count / Math.max(1, jobs().length)) * 100}%"></i></button>`;
+            })
+            .join("") +
+          "</div>"
+        );
+      }
+      function pipeline() {
+        if (!boardMode) return table();
+        let list = jobs().filter(
+          (j) =>
+            (filter === "" || j.stage === +filter) &&
+            (j.company + " " + j.role + " " + j.location)
+              .toLowerCase()
+              .includes(query.trim().toLowerCase()),
+        );
+        return (
+          '<div class="board">' +
+          stages
+            .map((s, i) => {
+              if (filter !== "" && +filter !== i) return "";
+              let group = list.filter((j) => j.stage === i);
+              return `<section style="--tone:${palette[i]}" ondragover="event.preventDefault();this.classList.add('over')" ondragleave="if(!this.contains(event.relatedTarget))this.classList.remove('over')" ondrop="event.preventDefault();this.classList.remove('over');moveJob(event.dataTransfer.getData('application/x-shortlist'),${i})"><div class="between"><strong>${s}</strong>${group.length}</div>${group.map((j) => `<article draggable="true" ondragstart="event.dataTransfer.setData('application/x-shortlist','${j.id}')"><button onclick="detail('${j.id}')">${logo(j)}<b>${esc(j.company)}</b><span>${esc(j.role)}</span><small>${esc(j.location)}</small>${j.due && !j.done ? `<small>${I("CalendarDays")} ${fmt(j.due)} · ${esc(j.task || "Follow up")}</small>` : ""}</button><select aria-label="Move ${esc(j.company)} to stage" onchange="moveJob('${j.id}',+this.value)">${options(j.stage)}</select></article>`).join("") || "<p>Drop a role here</p>"}</section>`;
+            })
+            .join("") +
+          "</div>"
+        );
+      }
+      function moveJob(id, s) {
+        let j = job(id);
+        if (!j || j.stage === s) return;
+        if (
+          s === 4 &&
+          j.due &&
+          !j.done &&
+          !confirm("Close this role and remove its outstanding reminder?")
+        ) {
+          render();
+          return;
+        }
+        if (s === 4 && !j.done) {
+          j.due = "";
+          j.task = "";
+        }
+        j.stage = s;
+        j.updated = day();
+        jobs().splice(jobs().indexOf(j), 1);
+        jobs().unshift(j);
+        save();
+        render();
+        notify("Moved to " + stages[s]);
+      }
+      function switchView(mode) {
+        boardMode = mode;
+        render();
+        $("main").querySelector("input[type=search]").value = query;
+      }
+      let sessionQuestions = [],
+        ticker;
+      function practice(index) {
+        let j = job(selected),
+          qs = sessionQuestions,
+          q = qs[index];
+        if (!q || !j) return;
+        clearInterval(ticker);
+        show(
+          "Interview practice",
+          `<section class="practice"><div class="between"><span>${esc(j.company)} · ${index + 1} of ${qs.length}</span><b id="clock">01:30</b></div><h2>${esc(q)}</h2><div class="meter"><i id="timebar"></i></div><button class="ghost" id="pause">Start timer</button></section><label>Your answer<textarea rows="5" id="response" placeholder="Describe the challenge, your decision and the result.">${esc(j.answers?.[q])}</textarea></label><div class="between"><small id="wordcount"></small><small>90-second practice</small></div><div class="checks">${["Context", "My action", "Result"].map((t, i) => `<label><input type="checkbox" ${j.review?.[q]?.[i] ? "checked" : ""}>${t}</label>`).join("")}</div><small>Self-review · Check the parts your answer covers.</small><div class="actions">${index ? '<button id="prev">Previous</button>' : ""}<div class="grow"></div><button class="primary" id="nextq">${index === qs.length - 1 ? "Finish practice" : "Next question"} →</button></div>`,
+        );
+        let left = 90,
+          deadline;
+        const stop = () => {
+          clearInterval(ticker);
+          deadline = null;
+        };
+        function tick() {
+          if (!$("clock")) {
+            stop();
+            return;
+          }
+          left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+          $("clock").textContent = "0" + Math.floor(left / 60) + ":" + String(left % 60).padStart(2, "0");
+          $("timebar").style.width = (left / 90) * 100 + "%";
+          if (!left) {
+            stop();
+            $("pause").textContent = "Restart timer";
+          }
+        }
+        $("pause").onclick = () => {
+          if (deadline) {
+            stop();
+            $("pause").textContent = "Resume";
+          } else {
+            deadline = Date.now() + (left || 90) * 1000;
+            tick();
+            ticker = setInterval(tick, 250);
+            $("pause").textContent = "Pause";
+          }
+        };
+        let count = () => {
+          $("wordcount").textContent = ($("response").value.match(/\S+/g) || []).length + " words";
+        };
+        count();
+        $("response").oninput = (e) => {
+          count();
+          j.answers ??= {};
+          j.answers[q] = e.target.value;
+          save();
+        };
+        modal.querySelectorAll(".checks input").forEach(
+          (input, i) =>
+            (input.onchange = () => {
+              j.review ??= {};
+              j.review[q] ??= {};
+              j.review[q][i] = input.checked;
+              save();
+            }),
+        );
+        if (index) $("prev").onclick = () => practice(index - 1);
+        $("nextq").onclick = () => {
+          if (index + 1 < qs.length) practice(index + 1);
+          else {
+            stop();
+            modal.close();
+            analyze();
+            notify(
+              "Practice finished · " +
+                qs.filter((x) => j.answers?.[x]?.trim()).length +
+                " answers recorded",
+            );
+          }
+        };
+      }
+      modal.addEventListener("close", () => {
+        if (!modal.open) {
+          clearInterval(ticker);
+          if (page === 4 && $("output")) analyze();
+        }
+      });
       function table(recent = false) {
         let list = jobs().filter(
           (j) =>
@@ -1185,19 +1936,7 @@
         return `<div class="between cardhead"><h2>${t}</h2>${p ? `<button class="link" onclick="go(${p})">View all ${I("ArrowRight")}</button>` : ""}</div>`;
       }
       function overview() {
-        return `<div class="stats">${land}${[
-          ["Total roles", "BriefcaseBusiness", ""],
-          ["Applied", "Send", 1],
-          ["Interviews", "MessagesSquare", 2],
-          ["Offers", "Trophy", 3],
-        ]
-          .map(
-            ([t, i, s]) =>
-              `<button onclick="go(1,'${s}')"><span class="row">${I(i)} ${t}</span><b>${jobs().filter((j) => s === "" || j.stage === s).length}</b></button>`,
-          )
-          .join(
-            "",
-          )}</div><div class="columns"><div class="card">${head("Recent applications", 1)}${table(true)}</div><div><div class="card">${head("Up next", 2)}${tasks(due().slice(0, 3))}</div><div class="callout"><h3 class="row">${I("Sparkles")} Résumé match</h3><p>Find skills you already cover and gaps to address before you apply.</p><button class="link" onclick="go(3)">Compare a role ${I("ArrowRight")}</button></div></div></div>`;
+        return `${focusPanel()}${metrics()}<div class="columns"><div class="card">${head("Recent applications", 1)}${table(true)}</div><div><div class="card">${head("Up next", 2)}${tasks(due().slice(0, 3))}</div><div class="callout"><h3 class="row">${I("Sparkles")} Résumé match</h3><p>Find skills you already cover and gaps to address before you apply.</p><button class="link" onclick="go(3)">Compare a role ${I("ArrowRight")}</button></div></div></div>`;
       }
       function options(s) {
         return stages
@@ -1207,7 +1946,7 @@
           .join("");
       }
       function applications() {
-        return `<div class="tools"><input type="search" placeholder="Search by role, company or location" aria-label="Search applications" oninput="query=this.value;$('list').innerHTML=table()"><select aria-label="Filter stage" onchange="filter=this.value;$('list').innerHTML=table()"><option value="">All stages</option>${options(filter === "" ? -1 : +filter)}</select></div><div class="card" id="list">${table()}</div>`;
+        return `<div class="tools"><input type="search" placeholder="Search by role, company or location" aria-label="Search applications" oninput="query=this.value;$('list').innerHTML=pipeline()"><select aria-label="Filter stage" onchange="filter=this.value;$('list').innerHTML=pipeline()"><option value="">All stages</option>${options(filter === "" ? -1 : +filter)}</select><div class="switch"><button class="${!boardMode ? "on" : ""}" onclick="switchView(false)">List</button><button class="${boardMode ? "on" : ""}" onclick="switchView(true)">Board</button></div></div><div class="${boardMode ? "" : "card"}" id="list">${pipeline()}</div>`;
       }
       function follow() {
         return `<div class="pair"><div class="card">${head("Scheduled · " + due().length)}${tasks(due())}</div><div class="card">${head("Completed")}${tasks(jobs().filter((j) => j.done && j.due))}</div></div>`;
@@ -1273,6 +2012,7 @@
         ][page];
         $("main").innerHTML =
           `<header class="between"><div class="row"><button class="mobile" aria-label="Menu" onclick="menu()">${I("Menu")}</button><span class="desktop">Workspace　/</span><strong>${pages[page]}</strong></div><div class="row"><span class="desktop">${fmt(day(), { weekday: "short", month: "short", day: "numeric", year: "numeric" })}　</span><button class="demo" onclick="toggle()">${touring ? "Exit demo" : store.sample ? "Demo data · Switch to personal" : "Personal · View demo"}</button></div></header>${touring ? tourBar() : ""}<div class="between intro"><div class="wrap"><h1>${title}</h1><p>${subtitle}</p></div>${page < 5 ? `<button class="primary" onclick="edit()">${I("Plus")} Add application</button>` : ""}</div>${[overview, applications, follow, studio, studio, settings][page]()}`;
+        if (page === 1) $("main").querySelector("input[type=search]").value = query;
         if (page === 3 || page === 4) analyze();
       }
       function show(title, content) {
@@ -1306,6 +2046,11 @@
           e.preventDefault();
           let v = Object.fromEntries(new FormData(e.target));
           for (let k in v) v[k] = v[k].trim();
+          if (v.stage === "4" && v.due && !j.done) {
+            if (!confirm("Close this role and remove its reminder?")) return;
+            v.due = "";
+            v.task = "";
+          }
           if (v.task && !v.due) {
             alert("Choose a due date for the next step, or clear the next step.");
             return;
@@ -1364,7 +2109,7 @@ ${esc(data().name)}</textarea></label><div class="actions"><button class="primar
         let j = job(selected) || jobs()[0];
         selected = j?.id || "";
         return `<div class="columns"><section class="card pad"><h2>${page === 3 ? "Your documents" : "Practice session"}</h2>
-<label>Target role<select onchange="selected=this.value;render()">${
+${page === 4 ? '<div class="between practiceTop"><b>90 seconds per question</b><button id="timed" class="primary" onclick="practice(0)">Start practice</button></div>' : ""}<label>Target role<select onchange="selected=this.value;render()">${
           jobs()
             .map(
               (x) =>
@@ -1374,7 +2119,7 @@ ${esc(data().name)}</textarea></label><div class="actions"><button class="primar
         }</select></label>
 ${j ? `<label>Job description<textarea id="jd" rows="5" placeholder="Paste a job description" oninput="job(selected).jd=this.value;save();analyze()">${esc(j.jd)}</textarea></label>` : ""}
 <label>Base résumé · shared across roles<textarea id="resume" rows="${page === 3 ? 11 : 5}" oninput="data().resume=this.value;save();analyze()" placeholder="Paste your résumé as text">${esc(data().resume)}</textarea></label>
-<small>${touring ? "Tour changes disappear when you exit." : "Changes save automatically in this browser."}</small><div id="output"></div></section><div class="stack"><div class="card pad" id="analysis"></div><div class="card pad"><h2 class="row">${I("Sparkles")} AI coach</h2><p>${ai ? "Only when you click below, the role, job description and résumé text go to OpenAI. Remove personal details first. API usage may cost money." : "Offline mode is active. Enable the optional OpenAI connection in Settings for personalized coaching."}</p><button class="outline space" onclick="${ai ? "coach(this)" : "go(5)"}">${ai ? "Send to OpenAI and generate" : "Connection settings"}</button><br><button class="link" onclick="manualPrompt()">Prepare a prompt for Codex ${I("ArrowRight")}</button><div id="advice" class="result"></div></div></div></div>`;
+<small>${touring ? "Tour changes disappear when you exit." : "Changes save automatically in this browser."}</small><div id="output"></div></section><div class="stack"><div class="card pad" id="analysis"></div><div class="card pad"><h2 class="row">${I("Sparkles")} AI coach</h2><p>${ai ? "Only when you click below, the role, job description and résumé text go to OpenAI. Remove personal details first. API usage may cost money." : "Use a ready-to-copy prompt with your own Codex account. Review your details before sharing."}</p><button class="outline space" onclick="${ai ? "coach(this)" : "go(5)"}">${ai ? "Send to OpenAI and generate" : "Local AI setup"}</button><br><button class="link" onclick="manualPrompt()">Prepare a prompt for Codex ${I("ArrowRight")}</button><div id="advice" class="result"></div></div></div></div>`;
       }
       const lex =
         "design systems|system design|data modeling|distributed systems|project management|machine learning|deep learning|data analysis|product management|communication|leadership|accessibility|testing|performance|observability|analytics|marketing|sales|finance|accounting|research|recruiting|operations|security|figma|excel|tableau|power bi|python|java|javascript|typescript|react|vue|angular|html|css|next.js|node.js|graphql|rest|apis|sql|postgresql|mysql|redis|mongodb|kafka|docker|kubernetes|git|aws|azure|gcp|linux|rust|go|c++|c#|webgl|swift|kotlin|pytorch|terraform|ci/cd|agile|scrum|saas|crm".split(
@@ -1507,13 +2252,14 @@ ${j ? `<label>Job description<textarea id="jd" rows="5" placeholder="Paste a job
           out = $("output");
         out.innerHTML = "";
         $("advice").textContent = "";
+        if ($("timed")) $("timed").disabled = !j?.jd.trim();
         if (!j || !j.jd.trim()) {
           box.textContent = j ? "Paste a description to begin." : "Add a role to begin.";
           return;
         }
         let [ok, gaps] = match(j.jd, r),
           n = ok.length + gaps.length;
-        box.innerHTML = `<h2>Keyword coverage</h2><h1 class="space">${n && r.trim() ? Math.round((100 * ok.length) / n) + "%" : "—"}</h1><small>${ok.length} of ${n} terms found · literal text matching</small><h3 class="space">In your résumé</h3>${chips(ok)}<h3 class="space">Check for missing evidence</h3>${chips(gaps, "gap")}<p>Add a missing skill only if you can back it up with an example.</p>${proof(ok, r)}<button class="outline space" onclick="brief()">${I("FileDown")} Download brief</button>`;
+        box.innerHTML = `<div class="row score"><div class="donut" style="--part:${n && r.trim() ? (100 * ok.length) / n : 0}%"><b>${n && r.trim() ? Math.round((100 * ok.length) / n) + "%" : "—"}</b></div><div><h2>Keyword coverage</h2><small>${ok.length} of ${n} terms found</small><small>Literal text matching</small></div></div><h3 class="space">In your résumé</h3>${chips(ok)}<h3 class="space">Check for missing evidence</h3>${chips(gaps, "gap")}<p>Add a missing skill only if you can back it up with an example.</p>${proof(ok, r)}<button class="outline space" onclick="brief()">${I("FileDown")} Download brief</button>`;
         if (page === 3) {
           let lines = r
             .split("\n")
@@ -1540,6 +2286,7 @@ ${j ? `<label>Job description<textarea id="jd" rows="5" placeholder="Paste a job
             `How would you prioritize your first month as a ${j.role}?`,
             "Tell me about a time a teammate challenged your approach. What changed?",
           ];
+          sessionQuestions = questions;
           out.innerHTML =
             '<h2 class="space">Practice questions</h2><small>Use a concrete situation, your actions and the result.</small>' +
             questions
@@ -1638,6 +2385,10 @@ ${esc(data().resume)}</textarea><button class="primary" onclick="copyText('promp
             throw Error();
           for (let j of d.jobs) {
             if (
+              (j.review != null &&
+                (typeof j.review !== "object" ||
+                  Array.isArray(j.review) ||
+                  Object.values(j.review).some((x) => !x || typeof x !== "object"))) ||
               (j.url != null && typeof j.url !== "string") ||
               (j.answers != null &&
                 (typeof j.answers !== "object" ||
